@@ -1,0 +1,6 @@
+{
+  "name": "ForjaTreino",
+  "description": "Aplicativo web progressivo (PWA) 100% offline para treinos de musculação, cardio com cálculo de METs, evolução de medidas corporais, metas e biblioteca animada de exercícios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
